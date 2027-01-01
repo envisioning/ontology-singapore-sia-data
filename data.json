@@ -1086,11 +1086,15 @@
         "class": "context",
         "type": "compliance",
         "title": "Singapore CAAS SAF Levy & Centralized Procurement",
-        "summary": "World's first mandatory passenger SAF levy collected from October 2026 for departures starting January 2027 to fund a 1% SAF uplift target.",
+        "summary": "Singapore charges a levy on tickets sold from 2026-10-01 for flights that leave from 2027-01-01. Cargo follows for flights from 2028-01-01. The levy published for economy class runs from S$1.00 to Southeast Asia to S$10.40 to the Americas.",
         "part_of": null,
         "visibility": "public",
-        "verified_date": "2026-12-30",
+        "verified_date": "2026-12-31",
         "sources": [
+          {
+            "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+            "title": "Civil Aviation Authority of Singapore: SAF levy amounts"
+          },
           {
             "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
             "title": "Civil Aviation Authority of Singapore (CAAS)"
@@ -1104,11 +1108,19 @@
         "class": "context",
         "type": "policy",
         "title": "CORSIA & Extra-Regional Carbon Pricing",
-        "summary": "International aviation carbon offsetting (CORSIA) and European ETS/ReFuelEU obligations on SIA's long-haul European routes.",
+        "summary": "CORSIA, the UN offsetting scheme, applies between the states that take part, and should apply to nearly all states from 2027. 76% of the group's flight emissions fell under it on 2026-03-31. Emission charges came to S$64.5 million in the year to that date, up from S$45.3 million.",
         "part_of": null,
         "visibility": "public",
-        "verified_date": "2026-12-30",
+        "verified_date": "2026-12-31",
         "sources": [
+          {
+            "url": "https://climate.ec.europa.eu/eu-action/transport-decarbonisation/reducing-emissions-aviation_en",
+            "title": "European Commission: Reducing emissions from aviation"
+          },
+          {
+            "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+            "title": "Singapore Airlines Annual Report 2025/26"
+          },
           {
             "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
             "title": "Civil Aviation Authority of Singapore (CAAS)"
@@ -2018,6 +2030,7 @@
       "node_id": "off-long-haul",
       "as_of": "2026-03-31",
       "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
       "note": "SIA Group (SIA + Scoot) FY2025/26 record passengers carried (+7.7% YoY).",
       "visibility": "public"
     },
@@ -2161,6 +2174,7 @@
       "node_id": "dept-commercial",
       "as_of": "2026-03-31",
       "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
       "note": "SIA Group audited FY2025/26 record revenue (S$20.522 billion, +5.0% YoY).",
       "visibility": "public"
     },
@@ -2304,6 +2318,7 @@
       "node_id": "dept-commercial",
       "as_of": "2026-03-31",
       "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
       "note": "SIA Group operating profit or loss, financial year to 31 March.",
       "visibility": "public"
     },
@@ -2408,6 +2423,7 @@
       "node_id": "pro-revenue-management",
       "as_of": "2026-03-31",
       "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
       "note": "SIA Group FY2025/26 passenger load factor (+1.1 percentage points YoY).",
       "visibility": "public"
     },
@@ -2538,6 +2554,7 @@
       "node_id": "pro-fleet-planning",
       "as_of": "2025-03-31",
       "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2425.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
       "note": "SIA Group operating fleet at 31 March 2025: 198 passenger aircraft and 7 freighters.",
       "visibility": "public"
     },
@@ -2656,6 +2673,178 @@
       "as_of": "2025-12-31",
       "source": "https://www.cirium.com/thoughtcloud/most-on-time-airlines-airports-2025-revealed-cirium/",
       "note": "Cirium 2025: Singapore Airlines arrival on-time performance (within 15 minutes of schedule), 121,293 tracked flights.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_intensity_kg_per_ltk",
+      "label": "CO2 per load tonne-kilometre",
+      "group": "Carbon intensity per load tonne-kilometre",
+      "value": 0.98,
+      "status": "actual",
+      "unit": "kg CO2e/LTK",
+      "node_id": "cap-decarbonization",
+      "as_of": "2022-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "note": "SIA and Scoot, burned fuel only (scope 1), financial year to 31 March. Published in kilograms with two decimals.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_intensity_kg_per_ltk",
+      "label": "CO2 per load tonne-kilometre",
+      "group": "Carbon intensity per load tonne-kilometre",
+      "value": 0.8,
+      "status": "actual",
+      "unit": "kg CO2e/LTK",
+      "node_id": "cap-decarbonization",
+      "as_of": "2023-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "note": "SIA and Scoot, burned fuel only (scope 1), financial year to 31 March. Published in kilograms with two decimals.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_intensity_kg_per_ltk",
+      "label": "CO2 per load tonne-kilometre",
+      "group": "Carbon intensity per load tonne-kilometre",
+      "value": 0.78,
+      "status": "actual",
+      "unit": "kg CO2e/LTK",
+      "node_id": "cap-decarbonization",
+      "as_of": "2024-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "note": "SIA and Scoot, burned fuel only (scope 1), financial year to 31 March. Published in kilograms with two decimals.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_intensity_kg_per_ltk",
+      "label": "CO2 per load tonne-kilometre",
+      "group": "Carbon intensity per load tonne-kilometre",
+      "value": 0.81,
+      "status": "actual",
+      "unit": "kg CO2e/LTK",
+      "node_id": "cap-decarbonization",
+      "as_of": "2025-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "note": "SIA and Scoot, burned fuel only (scope 1), financial year to 31 March. Published in kilograms with two decimals.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_intensity_kg_per_ltk",
+      "label": "CO2 per load tonne-kilometre",
+      "group": "Carbon intensity per load tonne-kilometre",
+      "value": 0.81,
+      "status": "actual",
+      "unit": "kg CO2e/LTK",
+      "node_id": "cap-decarbonization",
+      "as_of": "2026-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport{yy-1}{yy}.pdf",
+      "note": "SIA and Scoot, burned fuel only (scope 1), financial year to 31 March. Published in kilograms with two decimals.",
+      "visibility": "public"
+    },
+    {
+      "metric": "co2_scope1_kt",
+      "label": "Scope 1 CO2 emissions, flight operations",
+      "group": "SIA Group flight emissions per year",
+      "value": 17781,
+      "status": "actual",
+      "unit": "thousand tonnes CO2e",
+      "node_id": "cap-decarbonization",
+      "as_of": "2026-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport{yy-1}{yy}.pdf",
+      "note": "SIA Group direct (Scope 1) emissions from flight operations, financial year to 31 March (tonnes CO2e).",
+      "visibility": "public"
+    },
+    {
+      "metric": "carbon_cost_sgd_m",
+      "label": "Emission charges",
+      "group": "Emission charges per year",
+      "value": 45.3,
+      "status": "actual",
+      "unit": "million SGD",
+      "node_id": "ctx-carbon-pricing",
+      "as_of": "2025-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "note": "\"Emission charges\" in the consolidated profit and loss account, financial year to 31 March. It includes the cost of CORSIA phase 1.",
+      "visibility": "public"
+    },
+    {
+      "metric": "carbon_cost_sgd_m",
+      "label": "Emission charges",
+      "group": "Emission charges per year",
+      "value": 64.5,
+      "status": "actual",
+      "unit": "million SGD",
+      "node_id": "ctx-carbon-pricing",
+      "as_of": "2026-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport2526.pdf",
+      "refresh_url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/annualreport{yy-1}{yy}.pdf",
+      "note": "\"Emission charges\" in the consolidated profit and loss account, financial year to 31 March. It includes the cost of CORSIA phase 1.",
+      "visibility": "public"
+    },
+    {
+      "metric": "corsia_share_pct",
+      "label": "Flight emissions under CORSIA",
+      "group": "Share of flight emissions with a CORSIA offsetting duty",
+      "value": 76,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "ctx-carbon-pricing",
+      "as_of": "2026-03-31",
+      "source": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/about-us/information-for-investors/annual-report/sustainabilityreport2526.pdf",
+      "note": "Share of the SIA Group flight emissions subject to CORSIA offsetting requirements as at 31 March 2026.",
+      "visibility": "public"
+    },
+    {
+      "metric": "saf_levy_economy_southeast_asia_sgd",
+      "label": "Southeast Asia",
+      "group": "Singapore fuel levy for one economy passenger",
+      "value": 1,
+      "status": "actual",
+      "unit": "SGD",
+      "node_id": "ctx-saf-mandate",
+      "as_of": "2025-11-10",
+      "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+      "note": "Amount published on 2025-11-10. The start later moved to tickets sold from 2026-10-01 for flights that leave Singapore from 2027-01-01. Premium cabins pay four times as much.",
+      "visibility": "public"
+    },
+    {
+      "metric": "saf_levy_economy_northeast_asia_sgd",
+      "label": "Northeast Asia, South Asia, Australia, Papua New Guinea",
+      "group": "Singapore fuel levy for one economy passenger",
+      "value": 2.8,
+      "status": "actual",
+      "unit": "SGD",
+      "node_id": "ctx-saf-mandate",
+      "as_of": "2025-11-10",
+      "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+      "note": "Amount published on 2025-11-10. The start later moved to tickets sold from 2026-10-01 for flights that leave Singapore from 2027-01-01. Premium cabins pay four times as much.",
+      "visibility": "public"
+    },
+    {
+      "metric": "saf_levy_economy_europe_sgd",
+      "label": "Europe, Middle East, Africa, Central and West Asia, Pacific Islands, New Zealand",
+      "group": "Singapore fuel levy for one economy passenger",
+      "value": 6.4,
+      "status": "actual",
+      "unit": "SGD",
+      "node_id": "ctx-saf-mandate",
+      "as_of": "2025-11-10",
+      "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+      "note": "Amount published on 2025-11-10. The start later moved to tickets sold from 2026-10-01 for flights that leave Singapore from 2027-01-01. Premium cabins pay four times as much.",
+      "visibility": "public"
+    },
+    {
+      "metric": "saf_levy_economy_americas_sgd",
+      "label": "Americas",
+      "group": "Singapore fuel levy for one economy passenger",
+      "value": 10.4,
+      "status": "actual",
+      "unit": "SGD",
+      "node_id": "ctx-saf-mandate",
+      "as_of": "2025-11-10",
+      "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+      "note": "Amount published on 2025-11-10. The start later moved to tickets sold from 2026-10-01 for flights that leave Singapore from 2027-01-01. Premium cabins pay four times as much.",
       "visibility": "public"
     }
   ],
@@ -4398,7 +4587,7 @@
       "added_at": "2026-12-30"
     }
   ],
-  "built_at": "2026-12-30T23:09:37.163Z",
+  "built_at": "2026-12-31T17:41:16.135Z",
   "implications": [
     {
       "id": "imp-20260120-autonomous-tractors",
@@ -4814,7 +5003,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-sia",
-    "checked_at": "2026-12-30T23:09:37.101Z",
+    "checked_at": "2026-12-31T17:41:16.019Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -4964,13 +5153,55 @@
         "kind": "stale_measure",
         "severity": "medium",
         "entity_id": "co2_scope1_kt",
-        "message": "Measure 'Scope 1 CO2 emissions, flight operations' (co2_scope1_kt) is stale (> 14 days since 2025-03-31)."
+        "message": "Measure 'Scope 1 CO2 emissions, flight operations' (co2_scope1_kt) is stale (> 14 days since 2026-03-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
         "entity_id": "on_time_performance_pct",
         "message": "Measure 'On-time performance' (on_time_performance_pct) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "co2_intensity_kg_per_ltk",
+        "message": "Measure 'CO2 per load tonne-kilometre' (co2_intensity_kg_per_ltk) is stale (> 14 days since 2026-03-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "carbon_cost_sgd_m",
+        "message": "Measure 'Emission charges' (carbon_cost_sgd_m) is stale (> 14 days since 2026-03-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "corsia_share_pct",
+        "message": "Measure 'Flight emissions under CORSIA' (corsia_share_pct) is stale (> 14 days since 2026-03-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "saf_levy_economy_southeast_asia_sgd",
+        "message": "Measure 'Southeast Asia' (saf_levy_economy_southeast_asia_sgd) is stale (> 14 days since 2025-11-10)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "saf_levy_economy_northeast_asia_sgd",
+        "message": "Measure 'Northeast Asia, South Asia, Australia, Papua New Guinea' (saf_levy_economy_northeast_asia_sgd) is stale (> 14 days since 2025-11-10)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "saf_levy_economy_europe_sgd",
+        "message": "Measure 'Europe, Middle East, Africa, Central and West Asia, Pacific Islands, New Zealand' (saf_levy_economy_europe_sgd) is stale (> 14 days since 2025-11-10)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "saf_levy_economy_americas_sgd",
+        "message": "Measure 'Americas' (saf_levy_economy_americas_sgd) is stale (> 14 days since 2025-11-10)."
       }
     ]
   },
@@ -5019,6 +5250,8 @@
         "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile robots and driverless tractors move bags and cargo around the aircraft, robotic arms handle loads, and drones inspect the airframe. Computer vision and machine learning let these machines recognize what is around them and carry out each task consistently.",
         "The aim is a shorter stop on the ground, with cleaning, loading and inspection running side by side. Machines also take over strenuous manual work, which leaves ground staff to supervise and to handle the exceptions."
       ],
@@ -5076,13 +5309,15 @@
       ]
     },
     "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9": {
-      "level": 7,
+      "level": 8,
       "explainer": "ai-supply-chain-orchestration",
       "explainer_text": {
         "headline": "AI agents turn live data into new logistics plans, with minimal human intervention.",
         "caption": "During a disruption, the system can reroute shipments and reallocate inventory while meeting cost and service targets."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Each agent in a supply chain orchestration system handles one task, such as routing, inventory placement, carrier selection or exceptions. A central layer coordinates the agents around business goals. They read shipment, sensor, weather and demand data, simulate possible responses and compare the trade-offs. Chosen actions pass to the systems that execute them, within limits the organization sets.",
         "The job is to replan quickly when a port closes, a storm hits or demand spikes, by rerouting shipments or moving stock. Unlike fixed planning cycles, the agents adjust the plan continuously, while people can keep authority over high-impact decisions."
       ],
@@ -5125,6 +5360,16 @@
           "source": {
             "url": "https://cordis.europa.eu/article/id/88697-feature-stories-intelligent-cargo-for-more-efficient-greener-logistics",
             "title": "Intelligent cargo for more efficient, greener logistics"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-10-15",
+          "event": "One Network Enterprises announced availability of a new version of its supply chain network for the logistics industry, powered by NEO intelligent agents, with a control tower that automates issue resolution.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/one-network-enterprises-delivers-product-and-service-enhancements-to-its-supply-chain-business-network-for-the-logistics-industry-300938495.html",
+            "title": "One Network Enterprises Delivers Product and Service Enhancements to Its Supply Chain Business Network for the Logistics Industry"
           }
         }
       ],
@@ -5169,6 +5414,8 @@
         "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 63% of global airlines surveyed.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "The recovery system takes in the state of flights, aircraft, crews and passengers after a disruption. Optimization algorithms and machine learning compare many possible plans, such as swapping aircraft or canceling one flight to protect others. Each plan must respect crew duty limits, maintenance windows and gate availability, and controllers approve one from a ranked list.",
         "Its job is to limit the knock-on effects of a disruption on the whole network. Manual recovery depends on experienced controllers working under time pressure, while the software can weigh far more options in the same window."
       ],
@@ -5223,6 +5470,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -5309,6 +5558,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -5435,6 +5686,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -5511,6 +5764,8 @@
         "caption": "Latency falls from over 600 ms in geostationary systems to as low as 20 to 40 ms, including for remote and mobile users."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "Hundreds or thousands of small satellites share the work of covering the ground. In broadband fleets, they relay data between user terminals and ground stations. Laser links can pass data directly from satellite to satellite, forming a mesh that needs fewer ground stations.",
         "Flying low shortens the signal path, so delay is far lower than with satellites in geostationary orbit. That serves remote areas, ships and aircraft where fiber or cellular networks do not reach. Adding satellites has a limit: in crowded fleets, signals can interfere with one another and degrade communication."
       ],
@@ -5657,6 +5912,8 @@
         "caption": "One chipset can talk to ground stations and to orbit, which extends coverage to places without towers."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A non-terrestrial link adapts the 5G radio interface to reach satellites. Signals take much longer to arrive, and satellite motion shifts their frequency, so the system adjusts timing and corrects the shift. The satellite either relays signals to the ground or carries the base station on board.",
         "One device chipset can then use towers or satellites, bringing connectivity and messaging to oceans, remote regions and disaster areas without a separate satellite service. Distance is the built-in limit, since a signal to orbit takes far longer than one to a nearby tower."
       ],
@@ -5741,6 +5998,8 @@
         "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A camera at the e-gate captures the traveler's face, and recognition software compares it with the photo in an electronic passport or an enrolled database. Some gates also check fingerprints or irises. The barrier stays locked until the match succeeds, then opens automatically.",
         "E-gates process travelers without an officer checking each one, so border staff can concentrate on exceptions and security oversight."
       ],
@@ -5887,6 +6146,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -5963,6 +6224,8 @@
         "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction.",
         "A machine learning forecaster is trained on historical weather records, satellite imagery, radar data and atmospheric measurements. From these it learns how weather patterns tend to develop. To make a forecast, the trained model takes in observations from sources such as satellites and weather stations and predicts the conditions that follow.",
         "The models are for producing forecasts much faster and with less computing than numerical weather prediction, for uses such as disaster preparedness, farming and renewable power. Their limit comes from learning by example: rare extreme events leave little data to learn from, so they are harder to predict."
       ],
@@ -6049,6 +6312,8 @@
         "caption": "Coverage stays continuous on the move, so operators can manage fleets and monitor equipment in real time."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 48% of global active commercial aviation fleet.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "An antenna on the vessel or aircraft connects to satellites in low, medium or geostationary orbit. Aircraft can also use ground stations, and ships can fall back on cellular networks. The system switches between these links according to availability, delay and bandwidth, while electronically steered antennas hold the connection on the move.",
         "Crews and operators use the link to manage fleets, monitor equipment and serve passengers, instead of waiting for information until port or landing. Signals through geostationary satellites travel a long way, which adds a noticeable delay."
       ],
@@ -6185,6 +6450,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -6274,6 +6541,8 @@
     "tech:trajectory-based-air-traffic-management-ffa240b6-872d-4e03-881e-e6f2a889d297": {
       "level": 7,
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Trajectory-based operations describe each flight as a path in latitude, longitude, altitude and time. The path is set before departure and updated as conditions change. Airline, aircraft and controllers share it. Through a datalink, the flight computer sends the aircraft's own predicted route to ground systems.",
         "The aim is to let controllers plan ahead from where aircraft are predicted to be, instead of correcting late. Planning of that kind can raise airspace capacity and cut fuel burn."
       ]
@@ -6281,6 +6550,8 @@
     "tech:contrail-avoidance-routing-a6da94e0-9b30-4ca6-ad36-3b051db310bc": {
       "level": 7,
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Contrail avoidance routing starts with a weather forecast of air cold and humid enough for the ice trails behind aircraft to persist. Flights headed into those patches are moved, either in the plan before departure or through air traffic control. Satellite images then show whether contrails formed.",
         "The aim is to reduce the heat trapped when persistent contrails spread into cirrus clouds, by changing only a few flights. Its limits are the difficulty of forecasting humidity at flight altitude and the extra fuel that a detour can burn."
       ]
@@ -6288,6 +6559,8 @@
     "tech:gnss-anti-spoofing-navigation-c2f976a2-84a6-4a6a-ac4c-2565a99a3aef": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
       ]
@@ -6295,6 +6568,8 @@
     "tech:airline-offer-and-order-retailing-aa0c34db-6c3d-535f-9401-5c8f83f077d0": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "When a customer asks, the airline assembles an offer that can combine flights, extras and partner services at a price. Accepting the offer creates a single order. The airline then changes, delivers and accounts for the purchase through that record, instead of through separate booking files, electronic tickets and add-on documents.",
         "Airlines use the model to sell bundles and third-party products without fixed fare structures, and to stop matching one record against another. Its limit is reach: travel agents, ground handlers, accounting systems and partner airlines must handle orders too, or the sale needs translating back into tickets."
       ]
@@ -6302,6 +6577,9 @@
     "tech:open-fan-jet-engines-f1e6e96e-07b1-41db-af95-bc8a44949e24": {
       "level": 5,
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A gas turbine core drives the uncased fan. Without a casing, the fan can be much larger and move more air for each unit of fuel burned in the core. Some designs place a row of variable-pitch blades ahead of fixed vanes that straighten the airflow. Others use two counter-rotating fans.",
         "Open-fan engines are meant to cut the fuel burn of airliners, especially single-aisle aircraft on short and medium routes. Removing the duct leaves noise as a design challenge, and the airframe has to accommodate the large fan."
       ]
@@ -6309,9 +6587,39 @@
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Air France-KLM and Emirates carry fewer passengers than in 2019, with more aircraft.",
+    "line": "Passengers",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "france-airfrance-klm": {
+        "from": 104.2,
+        "to": 102.8
+      },
+      "germany-lufthansa": {
+        "from": 145.3,
+        "to": 135
+      },
+      "uae-emirates": {
+        "from": 58.6,
+        "to": 53.2
+      },
+      "singapore-sia": {
+        "from": 36.1,
+        "to": 42.4
+      },
+      "us-delta": {
+        "from": 200,
+        "to": 200
+      }
     }
   }
 }
