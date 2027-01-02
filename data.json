@@ -5239,6 +5239,48 @@
       "country": "United States",
       "href": "/compare/singapore-sia/us-delta",
       "brief_href": "/compare/singapore-sia/us-delta/brief"
+    },
+    {
+      "slug": "ireland-ryanair",
+      "name": "Ryanair Holdings",
+      "country": "Ireland",
+      "href": "/compare/singapore-sia/ireland-ryanair",
+      "brief_href": "/compare/singapore-sia/ireland-ryanair/brief"
+    },
+    {
+      "slug": "chile-latam",
+      "name": "LATAM Airlines Group",
+      "country": "Chile",
+      "href": "/compare/singapore-sia/chile-latam",
+      "brief_href": "/compare/singapore-sia/chile-latam/brief"
+    },
+    {
+      "slug": "australia-qantas",
+      "name": "Qantas Group",
+      "country": "Australia",
+      "href": "/compare/singapore-sia/australia-qantas",
+      "brief_href": "/compare/singapore-sia/australia-qantas/brief"
+    },
+    {
+      "slug": "us-united",
+      "name": "United Airlines Holdings",
+      "country": "United States",
+      "href": "/compare/singapore-sia/us-united",
+      "brief_href": "/compare/singapore-sia/us-united/brief"
+    },
+    {
+      "slug": "us-american",
+      "name": "American Airlines Group",
+      "country": "United States",
+      "href": "/compare/singapore-sia/us-american",
+      "brief_href": "/compare/singapore-sia/us-american/brief"
+    },
+    {
+      "slug": "uk-iag",
+      "name": "International Airlines Group (IAG)",
+      "country": "United Kingdom",
+      "href": "/compare/singapore-sia/uk-iag",
+      "brief_href": "/compare/singapore-sia/uk-iag/brief"
     }
   ],
   "research": {
@@ -5323,23 +5365,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-07",
-          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
-          "confidence": "low",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
-            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2003-08",
-          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
+          "reached_on": "1993",
+          "event": "Tuomas Sandholm reported TRACONET, a distributed system in which agents for the dispatch centres of different transport companies automatically coordinated vehicle routing by bidding for deliveries, with test results on real data.",
           "confidence": "medium",
           "source": {
-            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
-            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
+            "url": "https://mlanthology.org/aaai/1993/sandholm1993aaai-implementation",
+            "title": "An Implementation of the Contract Net Protocol Based on Marginal Cost Calculations (AAAI 1993)"
           }
         },
         {
@@ -6545,6 +6577,58 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Trajectory-based operations describe each flight as a path in latitude, longitude, altitude and time. The path is set before departure and updated as conditions change. Airline, aircraft and controllers share it. Through a datalink, the flight computer sends the aircraft's own predicted route to ground systems.",
         "The aim is to let controllers plan ahead from where aircraft are predicted to be, instead of correcting late. Planning of that kind can raise airspace capacity and cut fuel burn."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1972",
+          "event": "H. Erzberger and T. Pecsvaradi proposed describing an aircraft trajectory in four dimensions: three space coordinates plus elapsed time.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US7650232",
+            "title": "US7650232B1 - Trajectory specification for high capacity air traffic control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1974-08-01",
+          "event": "A US Department of Transportation study described strategic air traffic control, in which a central authority assigns each participating aircraft a conflict-free four-dimensional route-time profile.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/10919",
+            "title": "Strategic Control Algorithm Development: Volume 1. Summary"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-05",
+          "event": "Researchers reported tests of a ground-based 4D guidance program that helped controllers hold the predicted landing sequence to better than 10 seconds for each arrival.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/journal-of-navigation/article/groundbased-4d-guidance-of-flights-in-strong-winds/354F3CEC9FCE89393370F33E12C4CAC5",
+            "title": "Ground-based 4D guidance of flights in strong winds"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1995",
+          "event": "The PHARE programme demonstrated a system with controller tools, a live aircraft, 4D flight management systems and an air-ground datalink to negotiate conflict-free trajectories.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eurocontrol.int/phare/public/standard_page/PD1.html",
+            "title": "PHARE Demonstration 1"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006-08-17",
+          "event": "Boeing and NASA trialled Tailored Arrivals at San Francisco on 17 United Airlines 777 flights, using datalink to set a four-dimensional flight profile.",
+          "confidence": "high",
+          "source": {
+            "url": "https://boeing.mediaroom.com/2006-10-02-Boeing-NASA-Trials-of-Advanced-ATM-Concept-Show-Significant-Fuel-Savings",
+            "title": "Boeing, NASA Trials of Advanced ATM Concept Show Significant Fuel Savings"
+          }
+        }
       ]
     },
     "tech:contrail-avoidance-routing-a6da94e0-9b30-4ca6-ad36-3b051db310bc": {
@@ -6554,6 +6638,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Contrail avoidance routing starts with a weather forecast of air cold and humid enough for the ice trails behind aircraft to persist. Flights headed into those patches are moved, either in the plan before departure or through air traffic control. Satellite images then show whether contrails formed.",
         "The aim is to reduce the heat trapped when persistent contrails spread into cirrus clouds, by changing only a few flights. Its limits are the difficulty of forecasting humidity at flight altitude and the extra fuel that a detour can burn."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2005-02",
+          "event": "An Imperial College London team reported that contrail reduction would work better if it reacted day by day, and said it was studying aircraft routing that avoids contrail-forming air.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sciencedaily.com/releases/2005/02/050204213009.htm",
+            "title": "ScienceDaily release on Imperial College research into flight altitude and contrails"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021",
+          "event": "Eurocontrol's Maastricht control centre and DLR began a live trial that moved flights up or down to avoid forecast contrail regions and checked the result with satellite images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dlr.de/en/latest/news/2021/04/20211103_preventing-contrails-with-the-right-flight-altitude",
+            "title": "Preventing contrails with the right flight altitude"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10",
+          "event": "Etihad Airways, working with SATAVIA, adjusted the route of a commercial London to Abu Dhabi flight to avoid areas where harmful contrails were likely to form.",
+          "confidence": "high",
+          "source": {
+            "url": "https://worldairlinenews.com/2021/11/02/etihad-airways-operates-its-most-sustainable-flight-ever/",
+            "title": null
+          }
+        }
       ]
     },
     "tech:gnss-anti-spoofing-navigation-c2f976a2-84a6-4a6a-ac4c-2565a99a3aef": {
@@ -6563,6 +6679,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1984",
+          "event": "Plessey built the PA 9800, a GPS anti-jam unit, at Roke Manor.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1985",
+          "event": "The Plessey PA 9800 GPS anti-jam unit was tested at the US Army's Yuma Proving Ground in Arizona.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The UK General Lighthouse Authorities and the ACCSEAS project showed a prototype resilient navigation system aboard THV Galatea that switched to eLoran when GPS was jammed.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.rivieramm.com/news-content-hub/automatic-back-up-for-gps-demonstrated-in-jamming-trial-40843",
+            "title": "Automatic back-up for GPS demonstrated in jamming trial"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-01-07",
+          "event": "Regulus Cyber announced that its spoofing protection was available in the Pyramid GNSS receiver, aimed at markets including aviation and maritime.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/regulus-cyber-solves-the-cross-industry-threat-of-gnss-gps-spoofing-attacks-by-miniaturizing-its-anti-spoofing-technology-and-introducing-it-to-the-mass-market-300773063.html",
+            "title": "Regulus Cyber Solves the Cross-Industry Threat of GNSS (GPS) Spoofing Attacks"
+          }
+        }
       ]
     },
     "tech:airline-offer-and-order-retailing-aa0c34db-6c3d-535f-9401-5c8f83f077d0": {
@@ -6572,6 +6730,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "When a customer asks, the airline assembles an offer that can combine flights, extras and partner services at a price. Accepting the offer creates a single order. The airline then changes, delivers and accounts for the purchase through that record, instead of through separate booking files, electronic tickets and add-on documents.",
         "Airlines use the model to sell bundles and third-party products without fixed fare structures, and to stop matching one record against another. Its limit is reach: travel agents, ground handlers, accounting systems and partner airlines must handle orders too, or the sale needs translating back into tickets."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2017-08-25",
+          "event": "JR Technologies provided a prototype ONE Order sandbox, developed for IATA, with a virtual airline for testing order flows at IATA's NDC Hackathon in Silicon Valley.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/jr-technologies-developed-for-iata-the-first-ndc-one-order-enabled-sandbox-300525044.html",
+            "title": "JR Technologies Developed for IATA the First 'NDC ONE Order Enabled Sandbox'"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-10-11",
+          "event": "Amadeus started a pilot of IATA's ONE Order standard with British Airways for selling ancillaries, with end-to-end testing under way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.travolution.com/news/travel-sectors/air/amadeus-and-ba-embark-on-pilot-of-new-one-order-iata-ancillaries-standard/",
+            "title": "Amadeus and BA embark on pilot of new One Order IATA ancillaries standard"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-05-13",
+          "event": "Lufthansa Group reported a completed one-year ONE Order pilot at the airline, run with Lufthansa Systems, and became the first airline certified on the standard.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsroom.lufthansagroup.com/en/lufthansa-becomes-the-worlds-first-airline-to-earn-iata-one-order-certification/",
+            "title": "Lufthansa becomes the world's first airline to earn IATA ONE Order certification"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-12-13",
+          "event": "Finnair signed an agreement with Amadeus to move to offer and order retailing, as the first airline to adopt Amadeus's new system.",
+          "confidence": "high",
+          "source": {
+            "url": "https://amadeus.com/en/newsroom/press-releases/amadeus-partners-finnair-make-airline-retailing-transformation-reality",
+            "title": "Amadeus partners with Finnair to make airline retailing transformation reality"
+          }
+        }
       ]
     },
     "tech:open-fan-jet-engines-f1e6e96e-07b1-41db-af95-bc8a44949e24": {
@@ -6582,6 +6782,38 @@
         "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A gas turbine core drives the uncased fan. Without a casing, the fan can be much larger and move more air for each unit of fuel burned in the core. Some designs place a row of variable-pitch blades ahead of fixed vanes that straighten the airflow. Others use two counter-rotating fans.",
         "Open-fan engines are meant to cut the fuel burn of airliners, especially single-aisle aircraft on short and medium routes. Removing the duct leaves noise as a design challenge, and the airframe has to accommodate the large fan."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1975",
+          "event": "Carl Rohrbach and Bruce Metzger of Hamilton Standard outlined the propfan, a highly loaded, many-bladed unducted propulsor for high-speed airliners.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Propfan",
+            "title": "Propfan"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1984-05",
+          "event": "Boeing began wind tunnel tests of a GE counter-rotating model rig for the unducted fan.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/General_Electric_GE36",
+            "title": "General Electric GE36"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1985-08-29",
+          "event": "General Electric first ran the full-scale GE36 unducted fan demonstrator on a ground test stand.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/General_Electric_GE36",
+            "title": "General Electric GE36"
+          }
+        }
       ]
     },
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
@@ -6591,34 +6823,102 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
+          "source": {
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
+          }
+        }
       ]
     }
   },
   "compare_finding": {
-    "text": "Air France-KLM and Emirates carry fewer passengers than in 2019, with more aircraft.",
-    "line": "Passengers",
-    "since": 2019,
-    "share": false,
+    "text": "Carbon costs take 1.0% of Air France-KLM's revenue, 1.3% of Lufthansa's, 5.4% of Ryanair's and 1.1% of IAG's, up from 0.7%, 0.6%, 3.9% and 0.7% in 2023.",
+    "line": "Carbon cost as a share of revenue",
+    "since": 2023,
+    "share": true,
     "maps": {
       "france-airfrance-klm": {
-        "from": 104.2,
-        "to": 102.8
+        "from": 0.7,
+        "to": 1
       },
       "germany-lufthansa": {
-        "from": 145.3,
-        "to": 135
+        "from": 0.6,
+        "to": 1.3
       },
-      "uae-emirates": {
-        "from": 58.6,
-        "to": 53.2
+      "ireland-ryanair": {
+        "from": 3.9,
+        "to": 5.4
       },
-      "singapore-sia": {
-        "from": 36.1,
-        "to": 42.4
-      },
-      "us-delta": {
-        "from": 200,
-        "to": 200
+      "uk-iag": {
+        "from": 0.7,
+        "to": 1.1
       }
     }
   }
